@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>InBetween — Make Something Out of the Minutes Between</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="#" class="logo">InBetween</a>
+
+            <a href="#my-moments" class="nav-link">My Moments</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="hero">
+
+            <div class="container">
+
+                <p class="eyebrow">MAKE TIME COUNT</p>
+
+                <h1>
+                    Make something out of
+                    the minutes between.
+                </h1>
+
+                <p class="hero-text">
+                    Find a small activity that fits your time,
+                    energy, and what you want to do.
+                </p>
+
+                <a href="#moment-setup" class="primary-button">
+                    Find My Moment
+                </a>
+
+            </div>
+
+        </section>
+
+        <section id="moment-setup">
+
+            <div class="container">
+
+                <p class="eyebrow">YOUR MOMENT</p>
+
+                <h2>What do you want to do right now?</h2>
+
+                <div class="setup-group">
+
+                    <h3>How much time do you have?</h3>
+
+                    <div class="options">
+
+                        <button type="button" class="option-button">
+                            5 min
+                        </button>
+
+                        <button type="button" class="option-button">
+                            10 min
+                        </button>
+
+                        <button type="button" class="option-button">
+                            20 min
+                        </button>
+
+                        <button type="button" class="option-button">
+                            30+ min
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="setup-group">
+
+                    <h3>What's your energy like?</h3>
+
+                    <div class="options">
+
+                        <button type="button" class="option-button">
+                            Low
+                        </button>
+
+                        <button type="button" class="option-button">
+                            Normal
+                        </button>
+
+                        <button type="button" class="option-button">
+                            High
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="setup-group">
+
+                    <h3>What do you want?</h3>
+
+                    <div class="options">
+
+                        <button type="button" class="option-button">
+                            Learn
+                        </button>
+
+                        <button type="button" class="option-button">
+                            Create
+                        </button>
+
+                        <button type="button" class="option-button">
+                            Organize
+                        </button>
+
+                        <button type="button" class="option-button">
+                            Relax
+                        </button>
+
+                        <button type="button" class="option-button">
+                            Move
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <button type="button" id="find-button">
+                    Find My Moment
+                </button>
+
+            </div>
+
+        </section>
+
+        <section id="result">
+
+            <div class="container">
+
+                <p class="eyebrow">YOUR MOMENT</p>
+
+               <h2 id="result-title">Your next small moment.</h2>
+                <div class="result-card">
+
+                    <p id="result-description">
+                     Choose your time, energy, and goal to find something that fits.
+                   </p>
+
+            
+                    <div class="result-details">
+
+                        <span id="result-time">
+                            Time: —
+                        </span>
+
+                        <span id="result-energy">
+                            Energy: —
+                        </span>
+
+                        <span id="result-category">
+                            Category: —
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <button type="button" id="try-again-button">
+                    Try Another
+                </button>
+
+            </div>
+
+        </section>
+
+        <section id="my-moments">
+
+            <div class="container">
+
+                <p class="eyebrow">YOUR COLLECTION</p>
+
+                <h2>My Moments</h2>
+
+                <p>
+                    Create your own activities for the moments
+                    between your plans.
+                </p>
+
+                <form id="moment-form">
+
+                    <div class="form-group">
+
+                        <label for="activity-name">
+                            Activity name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="activity-name"
+                            placeholder="e.g. Review Python"
+                        >
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="activity-time">
+                            Time
+                        </label>
+
+                        <select id="activity-time">
+
+                            <option value="">
+                                Choose time
+                            </option>
+
+                            <option value="5">
+                                5 min
+                            </option>
+
+                            <option value="10">
+                                10 min
+                            </option>
+
+                            <option value="20">
+                                20 min
+                            </option>
+
+                            <option value="30">
+                                30+ min
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="activity-energy">
+                            Energy
+                        </label>
+
+                        <select id="activity-energy">
+
+                            <option value="">
+                                Choose energy
+                            </option>
+
+                            <option value="low">
+                                Low
+                            </option>
+
+                            <option value="normal">
+                                Normal
+                            </option>
+
+                            <option value="high">
+                                High
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="activity-category">
+                            Category
+                        </label>
+
+                        <select id="activity-category">
+
+                            <option value="">
+                                Choose category
+                            </option>
+
+                            <option value="learn">
+                                Learn
+                            </option>
+
+                            <option value="create">
+                                Create
+                            </option>
+                            <option value="organize">
+                                Organize
+                            </option>
+
+                            <option value="relax">
+                                Relax
+                            </option>
+
+                            <option value="move">
+                                Move
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <button type="submit" id="add-moment-button">
+                        Add Moment
+                    </button>
+
+                </form>
+
+                <div id="moments-list">
+
+                    <p id="empty-moments">
+                        You haven't added any moments yet.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <div class="container">
+
+            <p>
+                InBetween — Make something out of the
+                minutes between.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
