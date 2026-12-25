@@ -2,14 +2,23 @@
 
 InBetween is a small interactive web app that helps users turn a few spare minutes into a meaningful action. The app suggests activities based on the amount of time available, current energy level, and the kind of task the user wants to do.
 
-## Overview
+[![Activity picker](https://github.com/abdallah-mo/inbetween/actions/workflows/ci.yml/badge.svg)](https://github.com/abdallah-mo/inbetween/actions/workflows/ci.yml)
 
-Instead of letting short breaks disappear without purpose, InBetween gives a quick recommendation that matches the moment.
+## Try a break
 
-Examples:
-- 5 minutes + low energy + relax
-- 10 minutes + normal energy + create
-- 20 minutes + high energy + learn
+Open `index.html` locally. Select **5 min → Low → Move** and click **Find My Moment**. The result is **Try this: Stretch for a Few Minutes**. With **10 min → Normal → Learn**, retry switches between two choices.
+
+```mermaid
+flowchart LR
+  Choices --> Filter[Exact match in built-in list] --> Random[Random selection] --> Result
+  Form --> List[Session-only My Moments]
+```
+
+This is a rule-based front-end project. Some combinations have no match. Custom moments are separate from the suggestion pool and disappear on reload.
+
+## Checks
+
+With Node.js 24, run `node --check js/script.js` and `node --test test.cjs`. The tests exercise the actual script with a small DOM fixture. Check layout and keyboard navigation in a browser before UI changes.
 
 ## Features
 

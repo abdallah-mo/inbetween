@@ -529,12 +529,7 @@ momentForm.addEventListener("submit", function(e) {
 
 function updateMomentsList() {
 
-    const oldCards =
-        momentsList.querySelectorAll(".moment-card");
-
-    oldCards.forEach(function(card) {
-        card.remove();
-    });
+    momentsList.replaceChildren();
 
 
     if (myMoments.length === 0) {
